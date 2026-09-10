@@ -1,26 +1,32 @@
-<!--Infos-->
-<h1>Hello World! I'm Gustavo Rezende</h1>
+# Gustavo Rezende
 
-- :man_student: Studying Information Security
-- :man_technologist: Studying POO Java and Software Architecture :point_down:
-- ☕ Is live ❤️
+### Java Software Developer
 
-<!--ÍCONES DAS TECNOLOGIAS-->
-  <br>
-  <h1 align="center">TECHNOLOGIES</h1>
-  <div align="center">
-    <img align="center" src="https://img.icons8.com/color/48/000000/html-5--v1.png"/>
-    <img align="center" src="https://img.icons8.com/color/48/000000/css3.png"/>
-    <img align="center" src="https://img.icons8.com/color/48/000000/javascript--v2.png"/>
-    <img align="center" src="https://img.icons8.com/color/48/000000/python--v1.png"/>
-    <img align="center" src="https://img.icons8.com/color/48/000000/mysql-logo.png"/>
-    <img align="center" src="https://img.icons8.com/color/48/000000/java-coffee-cup-logo--v1.png"/>
-    <img align="center" src="https://img.icons8.com/color/48/000000/tomcat.png"/>
-    <img align="center" src="https://img.icons8.com/color/48/null/spring-logo.png"/>
-    <img align="center" src="https://img.icons8.com/color/48/null/microsoft-sql-server.png"/>
-    <img align="center" src="https://img.icons8.com/color/48/null/git.png"/>
-    <img align="center" src="https://img.icons8.com/color/48/null/linux--v1.png"/>
-  </div>
+Backend-focused software developer building reliable, scalable, and maintainable applications with Java. I enjoy designing well-structured APIs, applying sound software architecture principles, and turning business requirements into high-quality solutions.
 
-<hr>
- 
+## Core Technologies
+
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Spring](https://img.shields.io/badge/Spring-6DB33F?style=for-the-badge&logo=spring&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+
+## Engineering Focus
+
+- Java and Spring Boot applications
+- RESTful APIs and microservices
+- Relational databases, caching, and data persistence
+- Automated testing with JUnit, Mockito, and Testcontainers
+- Containerization, cloud infrastructure, and CI/CD pipelines
+- Clean Architecture, Domain-Driven Design, SOLID principles, and design patterns
+
+## Connect
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gustavo-caris-rezende)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:gustavocarisrezende@gmail.com)
