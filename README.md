@@ -22,7 +22,9 @@ The app uses **Tauri, Rust, React, TypeScript, and SQLite**. The Rust data layer
 
 *Beta screenshot with synthetic data.*
 
-## Backend stack
+## Tech stack
+
+### Backend
 
 ![Java, Spring, PostgreSQL, MySQL, Redis, Docker, Kubernetes, AWS, and Git](https://skillicons.dev/icons?i=java,spring,postgres,mysql,redis,docker,kubernetes,aws,git&perline=5)
 
@@ -30,3 +32,7 @@ The app uses **Tauri, Rust, React, TypeScript, and SQLite**. The Rust data layer
 - **Infrastructure and tooling** · Docker, Kubernetes, AWS, Git
 
 I use JUnit, Mockito, and Testcontainers for automated testing. I draw on Clean Architecture and domain-driven design to keep business logic clear.
+
+### Frontend
+
+![React and TypeScript](https://skillicons.dev/icons?i=react,ts)
