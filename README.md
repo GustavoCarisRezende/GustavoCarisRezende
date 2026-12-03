@@ -1,32 +1,32 @@
-# Gustavo Rezende
+# ![Gustavo Rezende · Java Backend Developer](assets/profile-banner.svg)
 
-### Java Software Developer
+[![Connect on LinkedIn](assets/contact-linkedin.svg)](https://www.linkedin.com/in/gustavo-caris-rezende)
+[![Email me](assets/contact-email.svg)](mailto:gustavocarisrezende@gmail.com)
 
-Backend-focused software developer building reliable, scalable, and maintainable applications with Java. I enjoy designing well-structured APIs, applying sound software architecture principles, and turning business requirements into high-quality solutions.
+I build backend applications with **Java and Spring Boot**, with a focus on REST APIs, data persistence, and automated testing. I enjoy turning business rules into code that’s easy to understand, test, and change.
 
-## Core Technologies
+## Featured project
 
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Spring](https://img.shields.io/badge/Spring-6DB33F?style=for-the-badge&logo=spring&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+### [Racing Data Studio](https://github.com/GustavoCarisRezende/racing-data-studio)
 
-## Engineering Focus
+![Status: Open beta](https://img.shields.io/badge/Status-Open%20beta-0F766E?style=flat-square)
+![License: Apache 2.0](https://img.shields.io/badge/License-Apache%202.0-334155?style=flat-square)
 
-- Java and Spring Boot applications
-- RESTful APIs and microservices
-- Relational databases, caching, and data persistence
-- Automated testing with JUnit, Mockito, and Testcontainers
-- Containerization, cloud infrastructure, and CI/CD pipelines
-- Clean Architecture, Domain-Driven Design, SOLID principles, and design patterns
+I’m building an open-source desktop app for exploring motorsport data locally. The beta lets you import Formula 1 seasons, compare drivers and teams in interactive charts, and save analyses you can revisit.
 
-## Connect
+The app uses **Tauri, Rust, React, TypeScript, and SQLite**. The Rust data layer keeps versioned snapshots of imported seasons so saved analyses can use a specific version of the data.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gustavo-caris-rezende)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:gustavocarisrezende@gmail.com)
+[Explore the code](https://github.com/GustavoCarisRezende/racing-data-studio) · [Read about the architecture](https://github.com/GustavoCarisRezende/racing-data-studio/blob/main/docs/en-US/DEVELOPMENT.md) · [Help test the beta](https://github.com/GustavoCarisRezende/racing-data-studio/blob/main/docs/en-US/BETA.md)
+
+[![Racing Data Studio sandbox with charts and filters using synthetic Formula 1 data](https://raw.githubusercontent.com/GustavoCarisRezende/racing-data-studio/main/docs/images/beta-sandbox.png)](https://github.com/GustavoCarisRezende/racing-data-studio)
+
+*Beta screenshot with synthetic data.*
+
+## Backend stack
+
+![Java, Spring, PostgreSQL, MySQL, Redis, Docker, Kubernetes, AWS, and Git](https://skillicons.dev/icons?i=java,spring,postgres,mysql,redis,docker,kubernetes,aws,git&perline=5)
+
+- **Backend and data** · Java, Spring Boot, PostgreSQL, MySQL, Redis
+- **Infrastructure and tooling** · Docker, Kubernetes, AWS, Git
+
+I use JUnit, Mockito, and Testcontainers for automated testing. I draw on Clean Architecture and domain-driven design to keep business logic clear.

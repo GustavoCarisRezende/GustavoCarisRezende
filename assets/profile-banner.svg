@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-labelledby="title">
+  <title id="title">Gustavo Rezende · Java Backend Developer</title>
+  <defs>
+    <linearGradient id="background" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#0b1628"/>
+      <stop offset="1" stop-color="#102c3a"/>
+    </linearGradient>
+    <linearGradient id="trace" x2="1" y2="0">
+      <stop stop-color="#368d98" stop-opacity=".1"/>
+      <stop offset=".42" stop-color="#62dfc9"/>
+      <stop offset="1" stop-color="#8cf0c8"/>
+    </linearGradient>
+    <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse">
+      <path d="M0 34V0H34" fill="none" stroke="#81b5bd" stroke-opacity=".16"/>
+    </pattern>
+    <clipPath id="frame">
+      <rect width="1200" height="260" rx="18"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="260" fill="url(#background)"/>
+    <path d="M845 0H1200V260H695Z" fill="#0b1b2a" opacity=".6"/>
+    <path d="M845 0H1200V260H695Z" fill="url(#grid)"/>
+    <path d="M845 0 695 260M868 0 718 260" fill="none" stroke="#87e9d6" stroke-opacity=".16"/>
+    <path d="M760 205 837 157H913L970 109H1036L1075 72H1153" fill="none" stroke="url(#trace)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M780 219 854 185H932L995 142H1053L1096 107H1153" fill="none" stroke="#79b0bb" stroke-opacity=".52" stroke-width="1.5" stroke-dasharray="5 7" stroke-linecap="round"/>
+    <g fill="#102732" stroke="#8cf0c8" stroke-width="2.5">
+      <circle cx="913" cy="157" r="5"/>
+      <circle cx="1036" cy="109" r="5"/>
+      <circle cx="1153" cy="72" r="5"/>
+    </g>
+    <rect x="66" y="53" width="44" height="4" rx="2" fill="#76e6cc"/>
+    <text x="64" y="134" fill="#f2fafc" font-family="Arial, sans-serif" font-size="69" font-weight="700">Gustavo Rezende</text>
+    <text x="68" y="187" fill="#a6f2e0" font-family="monospace" font-size="28" letter-spacing="1">Java Backend Developer</text>
+  </g>
+</svg>
