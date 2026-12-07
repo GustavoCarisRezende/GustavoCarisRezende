@@ -26,9 +26,9 @@ The app uses **Tauri, Rust, React, TypeScript, and SQLite**. The Rust data layer
 
 ### Backend
 
-![Java, Spring, PostgreSQL, MySQL, Redis, Docker, Kubernetes, AWS, and Git](https://skillicons.dev/icons?i=java,spring,postgres,mysql,redis,docker,kubernetes,aws,git&perline=5)
+![Java, Rust, Spring, PostgreSQL, MySQL, Redis, Docker, Kubernetes, AWS, and Git](https://skillicons.dev/icons?i=java,rust,spring,postgres,mysql,redis,docker,kubernetes,aws,git&perline=5)
 
-- **Backend and data** · Java, Spring Boot, PostgreSQL, MySQL, Redis
+- **Backend and data** · Java, Spring Boot, Rust, PostgreSQL, MySQL, Redis
 - **Infrastructure and tooling** · Docker, Kubernetes, AWS, Git
 
 I use JUnit, Mockito, and Testcontainers for automated testing. I draw on Clean Architecture and domain-driven design to keep business logic clear.
