@@ -10,17 +10,17 @@ I build backend applications with **Java and Spring Boot**, with a focus on REST
 ### [Racing Data Studio](https://github.com/GustavoCarisRezende/racing-data-studio)
 
 ![Status: Open beta](https://img.shields.io/badge/Status-Open%20beta-0F766E?style=flat-square)
-![License: Apache 2.0](https://img.shields.io/badge/License-Apache%202.0-334155?style=flat-square)
+![License: PolyForm Noncommercial 1.0.0](https://img.shields.io/badge/License-PolyForm%20Noncommercial%201.0.0-334155?style=flat-square)
 
-I’m building an open-source desktop app for exploring motorsport data locally. The beta lets you import Formula 1 seasons, compare drivers and teams in interactive charts, and save analyses you can revisit.
+I’m building a free, source-available desktop app for exploring motorsport data locally, without writing SQL. The beta lets you import Formula 1 seasons, follow standings and race results, compare drivers and teams in interactive charts, and save or export your analyses.
 
 The app uses **Tauri, Rust, React, TypeScript, and SQLite**. The Rust data layer keeps versioned snapshots of imported seasons so saved analyses can use a specific version of the data.
 
 [Explore the code](https://github.com/GustavoCarisRezende/racing-data-studio) · [Read about the architecture](https://github.com/GustavoCarisRezende/racing-data-studio/blob/main/docs/en-US/DEVELOPMENT.md) · [Help test the beta](https://github.com/GustavoCarisRezende/racing-data-studio/blob/main/docs/en-US/BETA.md)
 
-[![Racing Data Studio sandbox with charts and filters using synthetic Formula 1 data](https://raw.githubusercontent.com/GustavoCarisRezende/racing-data-studio/main/docs/images/beta-sandbox.png)](https://github.com/GustavoCarisRezende/racing-data-studio)
+[![Racing Data Studio home screen with driver standings, ready-made analyses, and race winners](https://raw.githubusercontent.com/GustavoCarisRezende/racing-data-studio/main/docs/images/en-US/home.png)](https://github.com/GustavoCarisRezende/racing-data-studio)
 
-*Beta screenshot with synthetic data.*
+*Beta screenshot with synthetic data: drivers, teams, and results are fictional.*
 
 ## Tech stack
 
