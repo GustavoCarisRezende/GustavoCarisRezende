@@ -14,7 +14,7 @@ I build backend applications with **Java and Spring Boot**, with a focus on REST
 
 I’m building a free, source-available desktop app for exploring motorsport data locally, without writing SQL. The beta lets you import Formula 1 seasons, follow standings and race results, compare drivers and teams in interactive charts, and save or export your analyses.
 
-The app uses **Tauri, Rust, React, TypeScript, and SQLite**. The Rust data layer keeps versioned snapshots of imported seasons so saved analyses can use a specific version of the data.
+The app uses **Electron, Rust, React, TypeScript, and SQLite**. The Rust data layer keeps versioned snapshots of imported seasons so saved analyses can use a specific version of the data.
 
 [Explore the code](https://github.com/GustavoCarisRezende/racing-data-studio) · [Read about the architecture](https://github.com/GustavoCarisRezende/racing-data-studio/blob/main/docs/en-US/DEVELOPMENT.md) · [Help test the beta](https://github.com/GustavoCarisRezende/racing-data-studio/blob/main/docs/en-US/BETA.md)
 
